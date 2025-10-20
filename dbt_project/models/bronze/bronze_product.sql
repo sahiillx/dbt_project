@@ -1,10 +1,6 @@
-{{
-  config(
-    materialized = 'view',
-    )
-}}
+
 
 SELECT *
 FROM 
 {{source('source', 'dim_product')}}
-LIMIT 20
+LIMIT 10
